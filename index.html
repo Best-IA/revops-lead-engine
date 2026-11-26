@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PulseScale RevOps | Pipeline & Lead Capture Engine</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="logo">PulseScale<span>.io</span></div>
+      <a href="#lead-form" class="btn-small">Book a Demo</a>
+    </div>
+  </header>
+
+  <main class="container hero">
+    <section class="hero-copy">
+      <span class="badge">Revenue Operations &amp; CRM Automation</span>
+      <h1>Turn inbound clicks into qualified pipeline automatically.</h1>
+      <p>
+        We help B2B teams capture high-intent leads, clean messy contact data,
+        score prospects automatically, and sync everything straight to your CRM.
+      </p>
+      <ul class="highlights">
+        <li>Instant lead validation &amp; duplicate protection</li>
+        <li>Automated lead scoring by company size &amp; role</li>
+        <li>Structured handoff to sales &amp; CRM workflows</li>
+      </ul>
+    </section>
+
+    <section class="form-card" id="lead-form">
+      <h2>Request a GTM Audit</h2>
+      <p class="form-subtitle">Tell us about your team and current lead flow.</p>
+
+      <form id="captureForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" placeholder="Tunde Adeyemi" required />
+          <small class="error-msg"></small>
+        </div>
+
+        <div class="field">
+          <label for="workEmail">Work Email *</label>
+          <input type="email" id="workEmail" name="workEmail" placeholder="tunde@company.com" required />
+          <small class="error-msg"></small>
+        </div>
+
+        <div class="field">
+          <label for="companyName">Company Name *</label>
+          <input type="text" id="companyName" name="companyName" placeholder="Acme Cloud Ltd" required />
+          <small class="error-msg"></small>
+        </div>
+
+        <div class="field">
+          <label for="companySize">Company Size</label>
+          <select id="companySize" name="companySize">
+            <option value="1-10">1–10 employees</option>
+            <option value="11-50" selected>11–50 employees</option>
+            <option value="51-200">51–200 employees</option>
+            <option value="201+">201+ employees</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="primaryGoal">Main Bottleneck</label>
+          <select id="primaryGoal" name="primaryGoal">
+            <option value="crm_cleanup">CRM Data Cleanup &amp; Deduplication</option>
+            <option value="lead_routing">Lead Routing &amp; Automation</option>
+            <option value="funnel_reporting">Pipeline &amp; Funnel Reporting</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-primary" id="submitBtn">Submit &amp; Score Lead</button>
+      </form>
+
+      <div id="statusBox" class="status-box hidden"></div>
+    </section>
+  </main>
+<section class="container pipeline-section" id="pipeline">
+    <div class="pipeline-header">
+      <div>
+        <h2>Scored Lead Pipeline</h2>
+        <p class="form-subtitle">Live deduplicated leads processed by the Python engine.</p>
+      </div>
+      <div class="pipeline-actions">
+        <button type="button" class="btn-secondary" id="refreshBtn">Refresh</button>
+        <a href="/api/leads.csv" class="btn-small">Export CSV</a>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Company</th>
+            <th>Size</th>
+            <th>Score</th>
+            <th>Tier</th>
+          </tr>
+        </thead>
+        <tbody id="leadsTableBody">
+          <tr>
+            <td colspan="6" class="empty-row">Loading leads...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>

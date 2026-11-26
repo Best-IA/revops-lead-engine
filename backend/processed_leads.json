@@ -1,0 +1,44 @@
+[
+  {
+    "first_name": "Adaeze",
+    "last_name": "Okafor",
+    "full_name": "Adaeze Okafor",
+    "email": "ada.okafor@fintechgrowth.io",
+    "company": "Fintech Growth Ltd",
+    "company_size": "51-200",
+    "primary_goal": "lead_routing",
+    "is_work_email": true,
+    "lead_score": 60,
+    "qualification_tier": "SQL - Fast Track",
+    "processed_at": "2026-11-26T14:30:43.474599+00:00",
+    "crm_sync_status": "SIMULATED_CRM_SYNC (Set HUBSPOT_ACCESS_TOKEN for live HubSpot sync)"
+  },
+  {
+    "first_name": "Isaac",
+    "last_name": "Best",
+    "full_name": "Isaac Best",
+    "email": "isaac@company.com",
+    "company": "Artisticbest",
+    "company_size": "11-50",
+    "primary_goal": "crm_cleanup",
+    "is_work_email": true,
+    "lead_score": 45,
+    "qualification_tier": "MQL - Sales Outreach",
+    "processed_at": "2026-11-26T14:58:59.916584+00:00",
+    "crm_sync_status": "SIMULATED_CRM_SYNC (Set HUBSPOT_ACCESS_TOKEN for live HubSpot sync)"
+  },
+  {
+    "first_name": "Yusuf",
+    "last_name": "Ahmed",
+    "full_name": "Yusuf Ahmed",
+    "email": "ahmed@buyus.com",
+    "company": "Buyustus",
+    "company_size": "1-10",
+    "primary_goal": "crm_cleanup",
+    "is_work_email": true,
+    "lead_score": 30,
+    "qualification_tier": "Nurture Sequence",
+    "processed_at": "2026-11-26T15:32:44.196118+00:00",
+    "crm_sync_status": "SIMULATED_CRM_SYNC (Set HUBSPOT_ACCESS_TOKEN for live HubSpot sync)"
+  }
+]
